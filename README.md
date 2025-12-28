@@ -1,5 +1,5 @@
-# 💫 About Me:
-Abdullah Ahtsham | Software Engineer & Mobile Developer<br><br>I am a Software Engineer with a passion for building robust, scalable mobile applications. <br>With a strong foundation in React Native, Dart, and Kotlin, I focus on creating high-quality cross-platform and native solutions. <br>I pride myself on being a developer who understands the nuances of design, ensuring that every line of code contributes to a superior user experience.
+# Hi I am Abdullah Ahtsham
+Software Engineer & Mobile Developer<br><br>I am a Software Engineer with a passion for building robust, scalable mobile applications. <br>With a strong foundation in React Native, Dart, and Kotlin, I focus on creating high-quality cross-platform and native solutions. <br>I pride myself on being a developer who understands the nuances of design, ensuring that every line of code contributes to a superior user experience.
 
 
 # 💻 Tech Stack:
